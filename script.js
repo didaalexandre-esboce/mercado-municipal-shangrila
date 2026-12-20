@@ -49,8 +49,8 @@ const openPlanModal = document.getElementById("openPlanModal");
 if (openPlanModal) {
   const showPlan = () => {
     openLightbox(
-      "assets/img/planta-boxes.png",
-      "Planta baixa do Mercado Municipal Shangri-lá",
+      "assets/img/planta-mapa-ilustrado.jpg",
+      "Mapa ilustrado e planta baixa do Mercado Municipal Shangri-lá",
       "Planta dos Boxes e Salas — Av. Pandiá Calógeras (acima) e Rua Visconde de Mauá (abaixo)"
     );
   };
